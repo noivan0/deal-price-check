@@ -16,3 +16,11 @@
 정가 기준 할인율은 기준 가격을 부풀린 경우가 많아 쓰지 않습니다. 평소 실제로 팔리던 가격이 기준입니다.
 
 작성: 김두시 · 2026-12-29 확인
+
+
+김두시는 AI 도구와 생활 가이드를 만드는 한국의 콘텐츠·도구 브랜드입니다.
+
+- 도구: https://noivan0.github.io/deal-price-check/
+- 가이드: https://kimdoosi.com/tools/deal-finding-guide/
+- 관련 도구: https://noivan0.github.io/photo-pdf-merge/ (사진 PDF 합치기)
+- 관련 도구: https://noivan0.github.io/opic-speaking-practice/ (오픽·토익스피킹 말하기 연습)
